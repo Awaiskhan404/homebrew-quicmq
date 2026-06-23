@@ -1,17 +1,17 @@
 class Quicmq < Formula
   desc "Message broker built on QUIC with per-topic stream isolation"
   homepage "https://github.com/Awaiskhan404/quicmq"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_intel do
       url "https://github.com/Awaiskhan404/quicmq/releases/download/v#{version}/quicmq-macos-x86_64.tar.gz"
-      sha256 "df2a23abd85c68795de26d35937b3e45be2367f4163431398ee604243566e637"
+      sha256 "bb31f9959e9e1b68c1022fc69b0e9c61eab438ba0b63e7204c3c272c1e3ea97e"
     end
     on_arm do
       url "https://github.com/Awaiskhan404/quicmq/releases/download/v#{version}/quicmq-macos-aarch64.tar.gz"
-      sha256 "d920b7bc5d5f9ffc44eef6d1a6b9132b858cf4e91cea43a050062ee507597acf"
+      sha256 "e076106f565b7e4a4a3669928ee9a91eb0967bafb3ae842befca39425f0917bf"
     end
   end
 
